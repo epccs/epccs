@@ -1,6 +1,6 @@
 # epccs
 
-Hi, I am Ron. I am an electrical engineer who likes a mix of power electronics and microcontrollers. I am in the process of switching gears back to my microcontroller projects; I was not able to do much of that at my last job, but now that I have admin rights on the computer in front of me again... I can make progress. Three and a half years ago I was starting to get the hang of VSCode with IntelliSense for AVR microcontrollers and thought that was amazing, but looking at how AI can get projects started now... it is just nuts, I can't believe how much has changed in such a short time.
+Hi, I'm Ron. I'm an electrical engineer who likes a mix of power electronics and microcontrollers. I'm getting back to my microcontroller projects. I wasn't able to do much of that between 2021 and 2025, but now that I'm no longer on a locked-down work computer, I can make progress. Back in 2017 I started migrating to VS Code, and later added code completion (IntelliSense) for small 8-bit AVR microcontrollers. I thought that was amazing, but with how much AI has changed things, there's no point in limiting myself to AVR.
 
 ## Musings (bimonthly)
 
