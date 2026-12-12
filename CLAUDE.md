@@ -9,6 +9,7 @@ test, or lint step — the only output is the rendered Markdown.
 
 - `README.md` — the profile landing page (intro + the current musing, to keep fresh material on the landing page).
 - `musings.md` — archive of older musings, newest at the top, each under its own `##` heading. When a new musing goes on README.md, move the previous one here.
+- `musings_new.md` — unlinked scratch list of ideas not yet explored (unordered bullets). Seeds for future musings; intentionally not linked from anywhere.
 - `experience.md` — reverse-chronological work history, oldest entries are the most polished.
 - `embedded_systems.md` — Ron's view of what embedded engineering is and his skill summary.
 - `crystal.md` — technical note on crystal oscillator PCB layout.
